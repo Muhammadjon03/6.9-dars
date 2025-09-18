@@ -1,0 +1,94 @@
+:root {
+  --bg: #f7fafc;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --border: #e6e9ee;
+}
+
+.users-root {
+  max-width: 980px;
+  margin: 28px auto;
+  padding: 16px;
+  background: var(--bg);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial;
+}
+
+.users-title {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  color: #0f172a;
+}
+
+.users-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 14px;
+}
+
+.user-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 6px 18px rgba(13, 17, 23, 0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.user-card-header {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #c7d2fe, #a7f3d0);
+  display: inline-grid;
+  place-items: center;
+  font-weight: 700;
+  color: #0b1220;
+}
+
+.user-logo {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  margin-left: auto;
+}
+
+.user-name {
+  margin: 0;
+  font-size: 16px;
+}
+
+.user-username {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.user-email {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.user-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.users-error {
+  color: #b91c1c;
+}
